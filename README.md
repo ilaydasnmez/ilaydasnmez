@@ -22,9 +22,8 @@
 
   <h3 style="color: #0f172a; border-left: 4px solid #38bdf8; padding-left: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">🤖 About Me</h3>
   <ul style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #334155; line-height: 1.6;">
-    <li>🚀 I am an engineering student driven by a passion for building complex robotic systems, mechanical design and electronic hardware.</li>
-    <li>🎯 Actively involved in multidisciplinary team projects, focusing on structural modeling, component integration, and intelligent system control.</li>
-    <li>💡 Always eager to learn new simulation tools and programming languages to optimize electromechanical performance.</li>
+    Fourth year Electrical and Electronics Engineering student interested in power systems, electrical systems, and practical engineering applications. Skilled in AutoCAD, SolidWorks, and MATLAB/Simulink. Experienced in developing engineering projects involving modeling, hardware integration, simulation, and design.
+
   </ul>
 
   <br>
@@ -32,7 +31,7 @@
   <h3 style="color: #0f172a; border-left: 4px solid #f59e0b; padding-left: 10px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">⚒️ Technical Skills</h3>
   <ul style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #334155; line-height: 1.8;">
     <li><b>Design & Prototyping:</b> SolidWorks <img src="https://img.shields.io/badge/Advanced-28a745?for-the-badge">, AutoCAD <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, 3D Modeling</li>
-    <li><b>Simulation & Control:</b> MATLAB <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge">, Simulink <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge"></li>
+    <li><b>Simulation & Control:</b> MATLAB <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, Simulink <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge""></li>
     <li><b>Robotics & Hardware:</b> Unmanned robotic systems, electro-mechanical integration</li>
     <li><b>Software & Tools:</b> Python <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge">, C <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge">, MS Office <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, HTML <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge"></li>
   </ul>
