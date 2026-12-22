@@ -33,7 +33,7 @@
     <li><b>Design & Prototyping:</b> SolidWorks <img src="https://img.shields.io/badge/Advanced-28a745?for-the-badge">, AutoCAD <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, 3D Modeling</li>
     <li><b>Simulation & Control:</b> MATLAB <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, Simulink <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge""></li>
     <li><b>Robotics & Hardware:</b> Unmanned robotic systems, electro-mechanical integration</li>
-    <li><b>Software & Tools:</b> Python <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge">, C <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge">, MS Office <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, HTML <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge"></li>
+    <li><b>Software & Tools:</b>  MS Office <img src="https://img.shields.io/badge/Intermediate-007ec6?for-the-badge">, HTML <img src="https://img.shields.io/badge/Learning-fe7d37?for-the-badge"></li>
   </ul>
 
 </div>
